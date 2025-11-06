@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login_register</title>
+    <link rel="stylesheet" href="login_register.css">
+</head>
+<body>
+    <div id="loginform">
+        <h2>Login</h2>
+        <h5>Enter login details to get acces</h5>
+        <label for="#">Username Or Email Address</label>
+        <input placeholder="Username / Email address" id="loginemail" type="text">
+        <label for="#">Password</label>
+        <input placeholder="Enter Password" id="loginpassword" type="text">
+        <button id="forgot">Forgot Password?</button>
+        <div class="btns">
+            <p>Don't have an accaunt? <a href="#" id="signupbtn">Sign Up </a> here</p>
+            <button onclick="login()">Login</button>
+        </div>
+    </div>
+
+    <div id="registerform">
+        <h2>Sign Up</h2>
+        <h5>Create your account get full access</h5>
+        <label for="#">Full Name</label>
+        <input placeholder="Enter full name" id="name" type="text"> 
+        <label for="#">Email Address</label>
+        <input placeholder="Enter email address" id="email" type="text">
+        <label for="#">Password</label>
+        <input placeholder="Enter Password" id="password" type="text">
+        <label for="#">Confirm Password</label>
+        <input placeholder="Confirm Password" id="confirmpassword" type="text">
+        <div class="btns">
+            <p>Already have an account? <a href="#" id="loginbtn">Login</a> here </p>
+            <button onclick="registration()">Sign Up</button>
+        </div>
+    </div>
+
+    <script src="./login_register.js"></script>
+</body>
+</html>

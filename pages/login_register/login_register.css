@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    height: 100vh;
+
+}
+
+label {
+    width: 100%;
+    font-size: 16px;
+    font-weight:600;
+    border-radius: 10px;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+#loginform,#registerform {
+    width: 700px; 
+    height: auto;
+    padding: 50px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 80px rgba(0, 0, 0, 0.241);
+
+}
+#loginform h5,#registerform h5{
+    margin-bottom: 50px;
+}
+#registerform{
+    display: none;
+}
+#forgot{
+    background-color: transparent;
+    border: none;
+    color: red;
+}
+#loginform h2,h5,#registerform h2,h5{
+    width: 100%;
+    text-align: center;
+}
+
+#loginform input,#registerform input {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 15px;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid rgb(222 ,222 ,222);
+
+}
+
+.btns{
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    a{
+        color: red;
+    }
+}
+
+.btns button {
+    width: 130px;
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+
+@media(max-width:768px) {
+    #loginform,#registerform{
+        width: 100%;
+    }
+}
