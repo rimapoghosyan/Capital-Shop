@@ -1513,6 +1513,9 @@ footer p {
         justify-content: start;
         flex-wrap: wrap;
     }
-
+.bagbox{
+    width:100%
 }
+}
+
 
